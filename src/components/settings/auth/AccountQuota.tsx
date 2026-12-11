@@ -153,6 +153,7 @@ export function AccountQuotaColumn({
                   key={line.key}
                   line={line}
                   breakdown={line.breakdown}
+                  queriedAt={queriedAt}
                   className={ROW_CLASS}
                 >
                   <QuotaRowCells
