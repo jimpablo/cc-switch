@@ -4956,6 +4956,7 @@
       "count": "Anzahl",
       "resetTime": "Zurücksetzung",
       "mayHaveReset": "Eventuell zurückgesetzt",
+      "calculatedAtQuery": "Stand bei Abruf {{time}}",
       "staleData": "Veraltete Daten"
     }
   },
